@@ -1,5 +1,5 @@
 @::r45f3r3-random
-@set masver=3.7
+@set masver=3.14
 @setlocal DisableDelayedExpansion
 @echo off
 
@@ -453,20 +453,26 @@ echo:
 if %winbuild% GEQ 10240 if %winbuild% LEQ 19045 if not defined _serexist if not defined _evalexist if not defined _ltscexist (
 call :dk_color2 %_Green% "       Tip:" %_White% " To activate ESU updates after W10 EOL, use TSforge option."
 )
+echo.
+echo         ============================================================
+echo                                FDH GROUP
+echo                                TECNOLOGIA
+echo         ============================================================
+echo.
 echo:
 echo:       ______________________________________________________________
 echo:
 echo:                 Activation Methods:
 echo:
 if defined _hwidgo (
-call :dk_color3 %_White% "             [1] " %_Green% "HWID" %_White% "                - Windows"
+call :dk_color3 %_White% "             [1] " %_Green% "Ativar Windows " %_White% "                - Windows"
 ) else (
-echo:             [1] HWID                - Windows
+echo:             [1] Ativar Windows                - Windows
 )
 if defined _ohookgo (
-call :dk_color3 %_White% "             [2] " %_Green% "Ohook" %_White% "               - Office"
+call :dk_color3 %_White% "             [2] " %_Green% "Ativar Windows " %_White% "               - Office"
 ) else (
-echo:             [2] Ohook               - Office
+echo:             [2] Ativar Office                 - Office
 )
 if defined _tsforgego (
 call :dk_color3 %_White% "             [3] " %_Green% "TSforge" %_White% "             - Windows / Office / ESU"
@@ -477,18 +483,18 @@ echo:             [4] KMS38               - Windows
 echo:             [5] Online KMS          - Windows / Office
 echo:             __________________________________________________ 
 echo:
-echo:             [6] Check Activation Status
-echo:             [7] Change Windows Edition
-echo:             [8] Change Office Edition
+echo:             [6] Verificar status de ativacao
+echo:             [7] Alterar a edicao do Windows
+echo:             [8] Alterar edicao do Office
 echo:             __________________________________________________      
 echo:
-echo:             [9] Troubleshoot
+echo:             [9] Solucionar problemas
 echo:             [E] Extras
 echo:             [H] Help
 echo:             [0] Exit
 echo:       ______________________________________________________________
 echo:
-call :dk_color2 %_White% "         " %_Green% "Choose a menu option using your keyboard [1,2,3...E,H,0] :"
+call :dk_color2 %_White% "         " %_Green% "Escolha uma opcao de menu usando o teclado [1,2,3...E,H,0] :"
 choice /C:123456789EH0 /N
 set _erl=%errorlevel%
 
@@ -576,8 +582,8 @@ echo:
 echo:                     Extract $OEM$ folder on the desktop           
 echo:         ____________________________________________________________
 echo:
-echo:            [1] HWID             [Windows]
-echo:            [2] Ohook            [Office]
+echo:            [1] Ativar Windows             [Windows]
+echo:            [2] Ativar Office              [Office]
 echo:            [3] TSforge          [Windows / ESU / Office]
 echo:            [4] KMS38            [Windows]
 echo:            [5] Online KMS       [Windows / Office]
